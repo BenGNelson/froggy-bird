@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>froggy-bird — demo harness</title>
+  <link rel="stylesheet" href="../froggy-bird.css">
+  <style>
+    body {
+      max-width: 640px;
+      margin: 40px auto;
+      padding: 0 16px;
+      font-family: Georgia, 'Times New Roman', serif;
+      color: #1a1a1a;
+      background: #f2f5f0;
+    }
+    h1 { font-size: 1.3rem; }
+    p  { font-size: 0.9rem; color: #566359; }
+    code { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  </style>
+</head>
+<body>
+  <h1>froggy-bird — demo harness</h1>
+  <p>The module exactly as shipped, default configuration. Click, tap, or press
+     Space to flap. This page is the parity reference: it must play identically
+     to every consumer's embed.</p>
+
+  <div id="game"></div>
+
+  <p><code>window.FroggyBird.init(el, opts)</code> — see the README for the
+     options consumers can pass.</p>
+
+  <script src="../froggy-bird.js"></script>
+  <script>
+    window.FroggyBird.init(document.getElementById('game'));
+  </script>
+</body>
+</html>
